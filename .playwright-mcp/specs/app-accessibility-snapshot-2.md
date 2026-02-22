@@ -1,0 +1,46 @@
+- generic [ref=e423]:
+  - banner [ref=e424]:
+    - generic [ref=e425]:
+      - generic [ref=e426]: GREENKART
+      - generic [ref=e428]:
+        - searchbox "Search for Vegetables and Fruits" [active] [ref=e429]: Tomato
+        - button [ref=e430] [cursor=pointer]
+      - generic [ref=e431]:
+        - link "Limited offer - FREE Core Java & QA Resume course" [ref=e432] [cursor=pointer]:
+          - /url: https://rahulshettyacademy.com/
+        - link "Top Deals" [ref=e433] [cursor=pointer]:
+          - /url: "#/offers"
+        - link "Flight Booking" [ref=e434] [cursor=pointer]:
+          - /url: https://rahulshettyacademy.com/dropdownsPractise/
+        - table [ref=e436]:
+          - rowgroup [ref=e437]:
+            - 'row "Items : 0" [ref=e438]':
+              - cell "Items" [ref=e439]
+              - cell ":" [ref=e440]
+              - cell "0" [ref=e441]:
+                - strong [ref=e442]: "0"
+            - 'row "Price : 0" [ref=e443]':
+              - cell "Price" [ref=e444]
+              - cell ":" [ref=e445]
+              - cell "0" [ref=e446]:
+                - strong [ref=e447]: "0"
+        - link "Cart" [ref=e448] [cursor=pointer]:
+          - /url: "#"
+          - img "Cart" [ref=e449]
+  - generic [ref=e504]:
+    - img "Tomato - 1 Kg" [ref=e506]
+    - heading "Tomato - 1 Kg" [level=4] [ref=e507]
+    - paragraph [ref=e508]: ₹ 16
+    - generic [ref=e509]:
+      - link "–" [ref=e510] [cursor=pointer]:
+        - /url: "#"
+      - spinbutton [ref=e511]: "1"
+      - link "+" [ref=e512] [cursor=pointer]:
+        - /url: "#"
+    - button "ADD TO CART" [ref=e514] [cursor=pointer]
+  - contentinfo [ref=e500]:
+    - paragraph [ref=e501]:
+      - text: © 2019
+      - strong [ref=e502]: GreenKart
+      - text: "- buy veg and fruits online"
+  - text: ₹ ₹

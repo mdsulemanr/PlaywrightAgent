@@ -1,0 +1,44 @@
+- generic [ref=e423]:
+  - banner [ref=e424]:
+    - generic [ref=e425]:
+      - generic [ref=e426]: GREENKART
+      - generic [ref=e428]:
+        - searchbox "Search for Vegetables and Fruits" [active] [ref=e429]: xyz
+        - button [ref=e430] [cursor=pointer]
+      - generic [ref=e431]:
+        - link "Limited offer - FREE Core Java & QA Resume course" [ref=e432] [cursor=pointer]:
+          - /url: https://rahulshettyacademy.com/
+        - link "Top Deals" [ref=e433] [cursor=pointer]:
+          - /url: "#/offers"
+        - link "Flight Booking" [ref=e434] [cursor=pointer]:
+          - /url: https://rahulshettyacademy.com/dropdownsPractise/
+        - table [ref=e436]:
+          - rowgroup [ref=e437]:
+            - 'row "Items : 0" [ref=e536]':
+              - cell "Items" [ref=e439]
+              - cell ":" [ref=e440]
+              - cell "0" [ref=e537]:
+                - strong [ref=e442]: "0"
+            - 'row "Price : 0" [ref=e538]':
+              - cell "Price" [ref=e444]
+              - cell ":" [ref=e445]
+              - cell "0" [ref=e539]:
+                - strong [ref=e447]: "0"
+        - link "Cart" [ref=e448] [cursor=pointer]:
+          - /url: "#"
+          - img "Cart" [ref=e449]
+        - generic [ref=e519]:
+          - generic [ref=e540]:
+            - img "empty-cart" [ref=e541]
+            - heading "You cart is empty!" [level=2] [ref=e542]
+          - button "PROCEED TO CHECKOUT" [ref=e535]
+  - generic [ref=e544]:
+    - img "Empty Tree" [ref=e545]
+    - heading "Sorry, no products matched your search!" [level=2] [ref=e546]
+    - paragraph [ref=e547]: Enter a different keyword and try.
+  - contentinfo [ref=e500]:
+    - paragraph [ref=e501]:
+      - text: © 2019
+      - strong [ref=e502]: GreenKart
+      - text: "- buy veg and fruits online"
+  - text: ₹ ₹
